@@ -1,0 +1,24 @@
+{
+  "name": "Sobuj Bazar - Fresh Vegetable Shop",
+  "short_name": "Sobuj Bazar",
+  "description": "Order fresh vegetables online from Sobuj Bazar",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#22c55e",
+  "theme_color": "#22c55e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/22c55e/ffffff?text=SB",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://placehold.co/512x512/22c55e/ffffff?text=SB",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}{}
